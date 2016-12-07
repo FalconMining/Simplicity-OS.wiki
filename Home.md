@@ -2,5 +2,5 @@ Welcome to the Simplicity-OS wiki!
 
 Simplicity OS - The OS for business and workflow, featuring a modern clean look and a quick and responsive interface, Simplicity is built for people who want to get things done. Currently based off of a Linux distribution, Simplicity is made so that any system can run it efficiently and so that it is not taxing on available hardware.
 
-                                          -- Description -- 
+                                      -- Description -- 
 First of all, you should never have to start a separate program for text editing and/or ideas, so we made the home screen a full wall for everything that you can think of. This will include small tabs at the top in order to switch through different note pages. For access to the other programs and software on the OS, there is a home button located in the middle of the task bar. Upon interacting with the home button, a menu similar to the one found on windows eight point one will slide down from the top of the screen. On this slide all alternate programs and workflow tools can be found. The software icons will all be the same size and have a clean geometrical design to them. This is an operation system based completely for easy of usability and also for better workflow, College Students, Business Men, Small Businesses, and more.
